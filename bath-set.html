@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>국산 때밀이 3종 세트</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+KR:wght@400;600;700;800&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --page-width:640px;
+  --bg-paper:#FAF8F5; --bg-warm:#F3EFE6; --bg-sage:#EEF3EE; --bg-dark:#181A18;
+  --ink-main:#1C1D1B; --ink-sub:#555853;
+  --accent-spa:#2E6F5E; --accent-coral:#D95D43;
+  --grad:linear-gradient(135deg,var(--accent-spa),var(--accent-coral));
+  --sans:'Pretendard','Noto Sans KR',sans-serif;
+  --serif:'Noto Serif KR',serif;
+  --num:'Bebas Neue',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#d9d6cf;font-family:var(--sans);color:var(--ink-main);word-break:keep-all;-webkit-font-smoothing:antialiased}
+main{max-width:var(--page-width);margin:0 auto;background:var(--bg-paper);overflow:hidden}
+section{position:relative;padding:88px 28px;text-align:center}
+.label{display:block;font-size:12px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--accent-spa);margin-bottom:18px}
+h1{font-size:clamp(56px,10vw,64px);font-weight:800;letter-spacing:-.03em;line-height:1.22}
+h2{font-size:clamp(28px,6vw,36px);font-weight:700;letter-spacing:-.02em;line-height:1.3}
+.desc{font-size:16px;font-weight:400;line-height:1.9;color:var(--ink-sub);margin-top:18px}
+.point{color:var(--accent-coral)}
+.muted{font-size:12px;line-height:1.8;opacity:.55}
+.num{display:block;font-family:var(--num);font-size:clamp(72px,13vw,96px);line-height:1;color:var(--accent-coral);white-space:nowrap}
+.num small{font-family:var(--sans);font-size:16px;font-weight:600;margin-left:6px}
+.ph{display:flex;align-items:center;justify-content:center;background:#E8E8E8;border:2px dashed #CCC;color:#777;font-size:14px;line-height:1.7;text-align:center;padding:20px;min-height:300px;margin-top:40px}
+.btn{display:inline-block;background:var(--accent-coral);color:#fff;text-decoration:none;font-size:17px;font-weight:700;padding:19px 36px;border-radius:100px;animation:pulse 1.5s infinite}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(217,93,67,.55)}
+  70%{box-shadow:0 0 0 14px rgba(217,93,67,0)}
+  100%{box-shadow:0 0 0 0 rgba(217,93,67,0)}
+}
+
+/* 01 히어로 */
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-top:56px;padding-bottom:56px;background:linear-gradient(180deg,var(--bg-paper) 55%,var(--bg-warm))}
+.badges{display:flex;justify-content:center;gap:8px;margin-bottom:28px;flex-wrap:wrap}
+.badge{display:flex;align-items:center;gap:8px;border:1px solid var(--accent-spa);color:var(--accent-spa);border-radius:100px;padding:8px 16px;font-size:13px;font-weight:600;background:#fff}
+.badge svg{width:24px;height:16px;border:1px solid #ddd}
+.hero .ph{width:100%;min-height:260px;margin:32px 0}
+
+/* 02 문제 공감 */
+.dark{background:var(--bg-dark);color:#fff}
+.dark .label{color:#8FC3B4}
+.dark .desc{color:rgba(255,255,255,.65)}
+.voc{margin-top:44px}
+.voc p{font-family:var(--serif);font-size:17px;line-height:1.9;padding:22px 0;border-top:1px solid rgba(255,255,255,.14)}
+.voc p:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+
+/* 03 패턴 A */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;text-align:left}
+.split h2{font-size:clamp(28px,4.6vw,30px)}
+.split .ph{margin:0;min-height:420px}
+.split .num{font-size:76px;margin-top:32px}
+
+/* 04 패턴 B */
+.sage{background:var(--bg-sage)}
+.bleed{padding:0 0 88px}
+.bleed .ph{margin:0;min-height:400px;border-width:0 0 2px}
+.bleed .body{padding:64px 28px 0}
+.bleed .num{margin-top:32px}
+
+/* 05 패턴 C */
+.overlay{min-height:680px;display:flex;align-items:center;justify-content:center;color:#fff}
+.overlay .ph{position:absolute;inset:0;margin:0;align-items:flex-start;padding-top:32px}
+.overlay::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.overlay .body{position:relative;z-index:1}
+.overlay .label{color:#A9D8CA}
+.overlay .desc{color:rgba(255,255,255,.85)}
+.overlay .num{margin-top:36px}
+
+/* 06 그라데이션 수치 */
+.grad{background:var(--grad);color:#fff}
+.grad .label,.grad .desc,.grad .num{color:#fff}
+.grad .num{font-size:96px;margin-top:40px}
+.bar-title{display:flex;justify-content:space-between;font-size:14px;font-weight:600;margin:28px 0 10px}
+.bar{height:8px;border-radius:8px;background:rgba(255,255,255,.28);overflow:hidden}
+.fill{height:100%;width:var(--to);background:#fff;transition:width 1.2s ease-out}
+.js .fill{width:0}
+.js .visible .fill{width:var(--to)}
+
+/* 07 비교표 */
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:56px;font-size:14px;line-height:1.6}
+th,td{padding:18px 6px;border-bottom:1px solid #e3ded3;vertical-align:middle}
+th:first-child,td:first-child{width:24%;text-align:left;font-weight:600}
+.other{opacity:.4}
+.ours{background:#fff;border-left:2px solid var(--accent-coral);border-right:2px solid var(--accent-coral);font-weight:600}
+thead .ours{border-top:2px solid var(--accent-coral)}
+tbody tr:last-child .ours{border-bottom:2px solid var(--accent-coral)}
+.rec{display:inline-block;background:var(--accent-coral);color:#fff;font-size:11px;border-radius:20px;padding:2px 10px;margin-bottom:6px}
+
+/* 08 타임라인 */
+.warm{background:var(--bg-warm)}
+.timeline{margin:52px 0 0 8px;border-left:2px solid var(--accent-spa);text-align:left}
+.step{position:relative;padding:0 0 40px 28px}
+.step:last-child{padding-bottom:0}
+.step::before{content:"";position:absolute;left:-8px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--bg-warm);border:3px solid var(--accent-spa)}
+.step b{display:block;font-size:12px;font-weight:600;letter-spacing:.15em;color:var(--accent-spa);margin-bottom:8px}
+.step p{font-family:var(--serif);font-size:17px;line-height:1.9}
+
+/* 09 리뷰 */
+.review{margin-top:40px;background:#fff;border:2px dashed #CCC;border-radius:16px;padding:32px 20px}
+.stars{font-size:30px;letter-spacing:6px;color:#CCC}
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.trust div{border:1px solid var(--accent-spa);border-radius:12px;padding:20px 8px;font-size:14px;font-weight:600;color:var(--accent-spa);line-height:1.7}
+
+/* 10 CTA */
+.final{padding-bottom:56px}
+.final .ph{margin:0 0 40px}
+.urgent{font-size:14px;margin-top:24px;opacity:.6}
+.notice{margin-top:64px;padding-top:28px;border-top:1px solid rgba(255,255,255,.15)}
+
+/* 페이드인 (JS가 없으면 전부 표시) */
+.js .fade{opacity:0;transform:translateY(24px);transition:opacity .6s ease-out,transform .6s ease-out}
+.js .fade.visible{opacity:1;transform:none}
+
+@media (max-width:520px){
+  .split{grid-template-columns:1fr;text-align:center}
+  .split .ph{min-height:300px}
+  table{font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){
+  .btn{animation:none}
+  .js .fade{opacity:1;transform:none;transition:none}
+  .fill{transition:none}
+}
+</style>
+</head>
+<body>
+<main>
+
+<!-- SECTION 01 : 히어로 배너 -->
+<section class="hero" data-section="hero">
+  <div class="badges">
+    <span class="badge">
+      <svg viewBox="-45 -30 90 60" role="img" aria-label="태극기">
+        <rect x="-45" y="-30" width="90" height="60" fill="#fff"/>
+        <g transform="rotate(33.69)">
+          <circle r="15" fill="#0047A0"/>
+          <path d="M-15 0A15 15 0 0 1 15 0Z" fill="#CD2E3A"/>
+          <circle cx="-7.5" r="7.5" fill="#CD2E3A"/>
+          <circle cx="7.5" r="7.5" fill="#0047A0"/>
+          <!-- 건 · 곤 -->
+          <path d="M-32.5-7.5h2.5v15h-2.5zM-28.75-7.5h2.5v15h-2.5zM-25-7.5h2.5v15h-2.5z"/>
+          <path d="M22.5-7.5h2.5v6.875h-2.5zM22.5.625h2.5v6.875h-2.5zM26.25-7.5h2.5v6.875h-2.5zM26.25.625h2.5v6.875h-2.5zM30-7.5h2.5v6.875h-2.5zM30 .625h2.5v6.875h-2.5z"/>
+        </g>
+        <g transform="rotate(-33.69)">
+          <!-- 리 -->
+          <path d="M-32.5-7.5h2.5v15h-2.5zM-28.75-7.5h2.5v6.875h-2.5zM-28.75.625h2.5v6.875h-2.5zM-25-7.5h2.5v15h-2.5z"/>
+          <!-- 감 -->
+          <path d="M22.5-7.5h2.5v6.875h-2.5zM22.5.625h2.5v6.875h-2.5zM26.25-7.5h2.5v15h-2.5zM30-7.5h2.5v6.875h-2.5zM30 .625h2.5v6.875h-2.5z"/>
+        </g>
+      </svg>
+      MADE IN KOREA
+    </span>
+    <span class="badge">3종 올인원 세트</span>
+  </div>
+  <span class="label">BATH CARE SET</span>
+  <h1>전신·등·발끝<br><span class="point">한 번에</span> 케어</h1>
+  <p class="desc">국내산 벙어리장갑·고리등밀이<br>스텐 발각질기 3종 세트</p>
+  <div class="ph">[히어로 배너 이미지 교체]<br>3종 전체 구성 컷</div>
+  <a class="btn" href="#cta">3종 세트 구성 보기</a>
+</section>
+
+<!-- SECTION 02 : 문제 공감 -->
+<section class="dark" data-section="problem">
+  <div class="fade">
+    <span class="label">CHECK · 목욕 고민</span>
+    <h2>목욕할 때마다<br>마주하는 <span class="point">불편함</span></h2>
+    <div class="voc">
+      <p>“물에 들어가니 너무 작아지는 타월”</p>
+      <p>“한쪽으로 몰려 뭉치는 스펀지”</p>
+      <p>“뭉쳐서 씻어내기 번거로운 각질”</p>
+    </div>
+    <div class="ph">[문제 공감 이미지 교체]<br>쪼그라든 타월·뭉친 내장재 상황 컷</div>
+  </div>
+</section>
+
+<!-- SECTION 03 : USP 1 (패턴 A) -->
+<section data-section="usp-mitten">
+  <div class="split fade">
+    <div>
+      <span class="label">POINT 01 · 전신</span>
+      <h2>손에 딱 맞는<br><span class="point">신축성</span> 장갑</h2>
+      <p class="desc">특수제조 신축 원단의 밀착 착용<br>안감 스펀지로 흐물거림 줄인 구조</p>
+      <span class="num"><span data-count="21">21</span>×<span data-count="13.5">13.5</span><small>cm</small></span>
+      <p class="muted">비스코스·스펀지·나일론 / 국산</p>
+    </div>
+    <div class="ph">[벙어리 장갑 이미지 교체]<br>장갑 형태·손목 밴드 컷</div>
+  </div>
+</section>
+
+<!-- SECTION 04 : USP 2 (패턴 B) -->
+<section class="sage bleed" data-section="usp-back">
+  <div class="ph">[고리 등밀이 이미지 교체]<br>양쪽 고리·원단·스펀지 확대 컷</div>
+  <div class="body fade">
+    <span class="label">POINT 02 · 등</span>
+    <h2>손 닿기 힘든 등엔<br><span class="point">양쪽 고리</span></h2>
+    <p class="desc">고리를 잡고 당겨 쓰는 수월한 등 관리<br>비스코스 원단에 스펀지 내장 구성</p>
+    <span class="num"><span data-count="55">55</span><small>cm</small></span>
+    <p class="muted">폭 10.5cm × 길이 55cm / 국산</p>
+  </div>
+</section>
+
+<!-- SECTION 05 : USP 3 (패턴 C) -->
+<section class="overlay" data-section="usp-foot">
+  <div class="ph">[각질제거기 배경 이미지 교체] 양면 디테일 컷</div>
+  <div class="body fade">
+    <span class="label">POINT 03 · 발끝</span>
+    <h2>거친 면·부드러운 면<br><span class="point">양면</span> 스텐 케어</h2>
+    <p class="desc">온수 불림 후 양면 사용, 솔 세정<br>발 크림과 물기 건조로 깔끔한 마무리</p>
+    <span class="num">3~<span data-count="5">5</span><small>분 온수 불림</small></span>
+    <p class="muted">헤드 6.5×2.5cm · 총길이 19.5cm<br>제조사 혜송 / 원산지 한국</p>
+  </div>
+</section>
+
+<!-- SECTION 06 : 수치·증거 (전면 그라데이션) -->
+<section class="grad" data-section="numbers">
+  <div class="fade">
+    <span class="label">MADE IN KOREA</span>
+    <h2>3종 모두<br>국내에서 만든 구성</h2>
+    <span class="num"><span data-count="3">3</span><small>종 국산</small></span>
+    <div class="bar-title"><span>국내 제조 구성품</span><span>3 / 3</span></div>
+    <div class="bar"><div class="fill" style="--to:100%"></div></div>
+    <div class="ph">[국산 인증 이미지 교체]<br>원산지 표시 라벨 컷</div>
+  </div>
+</section>
+
+<!-- SECTION 07 : 비교표 -->
+<section data-section="compare">
+  <div class="fade">
+    <span class="label">COMPARE</span>
+    <h2>따로 고를 필요 없는<br><span class="point">한 세트</span></h2>
+    <table>
+      <thead>
+        <tr><th>항목</th><th class="other">낱개로<br>각각 구매</th><th class="ours"><span class="rec">추천</span><br>3종 세트</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>제품 선택</td><td class="other">3번 따로</td><td class="ours">1번에 완료</td></tr>
+        <tr><td>케어 부위</td><td class="other">고른 제품만</td><td class="ours">전신·등·발</td></tr>
+        <tr><td>원산지</td><td class="other">제품별 확인</td><td class="ours">3종 국산</td></tr>
+        <tr><td>규격</td><td class="other">제품별 확인</td><td class="ours">한 페이지 안내</td></tr>
+      </tbody>
+    </table>
+    <div class="ph">[비교 섹션 이미지 교체]<br>세트 구성 평면 컷</div>
+  </div>
+</section>
+
+<!-- SECTION 08 : 타임라인 -->
+<section class="warm" data-section="timeline">
+  <div class="fade">
+    <span class="label">ROUTINE</span>
+    <h2>머리부터 발끝까지<br>이어지는 <span class="point">목욕 루틴</span></h2>
+    <div class="timeline">
+      <div class="step"><b>STEP 01 · 전신</b><p>“장갑 쏙 끼고 팔다리부터 시작!”</p></div>
+      <div class="step"><b>STEP 02 · 등</b><p>“고리 양쪽 잡고 등까지 쓱쓱!”</p></div>
+      <div class="step"><b>STEP 03 · 발끝</b><p>“불린 발뒤꿈치는 양면으로 차근차근!”</p></div>
+      <div class="step"><b>FINISH · 마무리</b><p>“솔로 씻고 말려 두면 정리 끝!”</p></div>
+    </div>
+    <p class="muted" style="margin-top:32px">※ 사용 흐름을 말투로 표현한 예시이며 실제 구매 후기가 아닙니다.</p>
+    <div class="ph">[루틴 이미지 교체]<br>전신 → 등 → 발뒤꿈치 3단 컷</div>
+  </div>
+</section>
+
+<!-- SECTION 09 : 리뷰·신뢰 -->
+<section class="sage" data-section="review">
+  <div class="fade">
+    <span class="label">REVIEW &amp; TRUST</span>
+    <h2>확인하고 고르는<br><span class="point">제품 정보</span></h2>
+    <!-- 실제 리뷰가 생기기 전에는 이 블록을 삭제해서 올리세요 -->
+    <div class="review">
+      <div class="stars">☆☆☆☆☆</div>
+      <p class="desc">[실구매 평점·후기 입력 자리]</p>
+    </div>
+    <div class="trust">
+      <div>3종 국산<br>한국 제조</div>
+      <div>실측 규격<br>상세 안내</div>
+    </div>
+    <div class="ph">[리뷰 섹션 이미지 교체]<br>실제 제품 사용 컷</div>
+  </div>
+</section>
+
+<!-- SECTION 10 : 최종 CTA -->
+<section class="dark final" id="cta" data-section="cta">
+  <div class="fade">
+    <div class="ph">[최종 CTA 이미지 교체]<br>3종 패키지 컷</div>
+    <span class="label">ALL IN ONE SET</span>
+    <h2>전신·등·발각질<br><span class="point">3종</span>을 한 번에</h2>
+    <p class="desc" style="margin-bottom:36px">벙어리 장갑과 고리 등밀이<br>스텐 각질제거기까지 갖춘 구성</p>
+    <a class="btn" href="#">목욕 3종 세트 바로 구매하기</a>
+    <p class="urgent">지금 구성으로 3종 풀세트 만나보기</p>
+    <div class="notice muted">
+      <p>세트 구성품(벙어리 장갑, 고리 등밀이, 스텐 각질제거기) 색상은 랜덤으로 발송됩니다.</p>
+      <p>각질제거기는 상처·염증 부위를 피하고, 과도한 사용에 주의해 주세요.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<script>
+(function(){
+  if(!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js');
+
+  function countUp(el){
+    var target=parseFloat(el.dataset.count);
+    var digits=(el.dataset.count.split('.')[1]||'').length;
+    var start=null;
+    function tick(t){
+      if(start===null) start=t;
+      var p=Math.min((t-start)/1500,1);
+      el.textContent=(target*p).toFixed(digits);
+      if(p<1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(!e.isIntersecting) return;
+      e.target.classList.add('visible');
+      e.target.querySelectorAll('[data-count]').forEach(countUp);
+      io.unobserve(e.target);
+    });
+  },{threshold:0.15});
+
+  document.querySelectorAll('.fade').forEach(function(el){io.observe(el);});
+})();
+</script>
+</body>
+</html>
